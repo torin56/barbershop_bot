@@ -8,8 +8,8 @@ const BOT_TOKEN = process.env.BOT_TOKEN;
 const SUPABASE_URL = process.env.VITE_SUPABASE_URL;
 const SUPABASE_ANON_KEY = process.env.VITE_SUPABASE_ANON_KEY;
 
-if (!8830774647:AAEeMnaKwYbGEooUCL-mB82YkkPdFIC2j5s) {
-  console.error('8830774647:AAEeMnaKwYbGEooUCL-mB82YkkPdFIC2j5s.env');
+if (!BOT_TOKEN) {
+  console.error('BOT_TOKEN не найден в .env');
   process.exit(1);
 }
 
